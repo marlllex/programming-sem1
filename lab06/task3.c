@@ -51,7 +51,7 @@ int main(void) {
 
     // Почергове звільнення пам'яті кожного слова
     for (int i = 0; i < n; i++) {
-        // free(words[i]); // <-- НАВМИСНО ЗАКОМЕНТОВАНО ДЛЯ ТЕСТУ ВИТОКУ (ASAN)
+        free(words[i]);
         words[i] = NULL;
     }
 
@@ -59,6 +59,6 @@ int main(void) {
     free(words);
     words = NULL;
 
-    printf("\nРоботу завершено.\n");
+    printf("\nВсю пам'ять успішно звільнено.\n");
     return 0;
 }
