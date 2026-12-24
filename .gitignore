@@ -13,3 +13,11 @@
 
 *.exe
 lab05/
+
+# Lab 08 build artifacts
+build/
+*.o
+*.i
+*.bin
+lab08/devicedb
+lab08/devicedb.exe
